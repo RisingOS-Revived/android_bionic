@@ -94,7 +94,7 @@ static const PrefixEntry kOverlayDirs[] = {
 };
 
 static const PrefixEntry kRomArtifactPrefixes[] = {
-    PE("org.evolution."),
+    PE("org.rising."),
     PE("org.lineageos."),
     PE("org.libremobileos."),
     PE("com.crdroid."),
@@ -109,7 +109,7 @@ static const PrefixEntry kRomArtifactPrefixes[] = {
 };
 
 static const PrefixEntry kProcFilterKeywords[] = {
-    PE("lineage"), PE("Lineage"), PE("evolution"), PE("Evolution"),
+    PE("lineage"), PE("Lineage"), PE("rising"), PE("Rising"),
     PE("omnirom"), PE("aospa"),
     { nullptr, 0 }
 };
@@ -1151,7 +1151,7 @@ static const char* const kVintfFilterPaths[] = {
 };
 
 static const char* const kVintfFilterKeywords[] = {
-    "lineage", "Lineage", "evolution", "Evolution", nullptr
+    "lineage", "Lineage", "rising", "Rising", nullptr
 };
 #endif
 
@@ -1202,8 +1202,8 @@ int custom_rom_hide_filter_vintf(const char* path) {
 }
 
 static const char* const kSpoofedEmptyProps[] = {
-    "ro.evolution.version", "ro.evolution.build.version", "ro.evolution.display.version",
-    "ro.evolution.spoof.pif", "ro.evolution.spoof.trickystore",
+    "ro.rising.version", "ro.rising.build.version", "ro.rising.display.version",
+    "ro.rising.spoof.pif", "ro.rising.spoof.trickystore",
     "ro.lineage.version", "ro.lineage.build.version", "ro.cm.build.version",
     "ro.modversion", "init.svc_debug_pid.adb_root",
     "init.svc.adb_root", "service.adb.root", nullptr
